@@ -1,0 +1,119 @@
+{
+  "workbench.iconTheme": "catppuccin-frappe",
+  "workbench.colorTheme": "Catppuccin Frappé",
+  "editor.fontFamily": "Fira Code",
+  "editor.fontLigatures": true,
+  "editor.wordWrap": "on",
+  "editor.fontWeight": "400",
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.8,
+  "editor.occurrencesHighlight": "off",
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.semanticHighlighting.enabled": false,
+  "editor.minimap.enabled": false,
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.scrollbar.vertical": "visible",
+  "editor.linkedEditing": true,
+  "editor.mouseWheelZoom": true,
+  "editor.rulers": [80, 120],
+  "editor.cursorBlinking": "smooth",
+  "editor.renderLineHighlight": "gutter",
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "on",
+    "strings": "on"
+  },
+  "editor.inlayHints.padding": true,
+  "editor.guides.indentation": true,
+  "editor.tabCompletion": "on",
+  "editor.snippets.codeActions.enabled": true,
+  "editor.snippetSuggestions": "top",
+  "editor.guides.highlightActiveIndentation": true,
+  "editor.smoothScrolling": true,
+
+  "terminal.integrated.scrollback": 10000,
+  "terminal.integrated.initialHint": false,
+  "terminal.integrated.smoothScrolling": false,
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.cursorStyle": "line",
+  "editor.cursorWidth": 2,
+
+  "workbench.startupEditor": "newUntitledFile",
+
+  "window.zoomLevel": 2,
+  "window.commandCenter": false,
+
+  "breadcrumbs.icons": false,
+
+  "files.enableTrash": true,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmPasteNative": false,
+  "explorer.compactFolders": false,
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.spec.ts, ${capture}.test.ts",
+    "*.js": "${capture}.spec.js, ${capture}.test.js"
+  },
+
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.git": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/coverage": true,
+    "**/package-lock.json": true,
+    "**/.code-search": true,
+    "**/.DS_Store": true,
+    "**/.vscode": true,
+    "**/.history": true,
+    "**/.cache": true,
+    "**/.claude": true,
+    "**/.rai": true,
+    "**/.idea": true,
+    "**/.github": true
+  },
+
+  "git.enableSmartCommit": true,
+  "git.confirmSync": true,
+  "git.autofetch": true,
+  "git.blame.editorDecoration.enabled": true,
+
+  "gitlens.launchpad.indicator.enabled": false,
+
+  "scm.compactFolders": false,
+
+  "eslint.codeActionsOnSave.mode": "all",
+  "eslint.codeAction.disableRuleComment": {
+    "enable": true,
+    "location": "separateLine",
+    "commentStyle": "line"
+  },
+  "prettier.endOfLine": "lf",
+
+  "js/ts.autoClosingTags.enabled": true,
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "js/ts.updateImportsOnPaste.enabled": true,
+  "js/ts.inlayHints.parameterNames.enabled": "all",
+  "js/ts.inlayHints.propertyDeclarationTypes.enabled": true,
+  "js/ts.inlayHints.variableTypes.enabled": true,
+  "js/ts.suggest.includeCompletionsForImportStatements": true,
+
+  "workbench.tips.enabled": false,
+  "workbench.sideBar.location": "right",
+  "workbench.tree.indent": 16,
+  "workbench.layoutControl.enabled": false,
+  "workbench.layoutControl.type": "toggles",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.tabs.defaultColor": "terminal.ansiBlack",
+  "terminal.integrated.tabs.defaultIcon": "logo-github",
+  "chat.titleBar.openInAgentsWindow.enabled": false
+}
