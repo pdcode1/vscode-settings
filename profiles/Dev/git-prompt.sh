@@ -13,8 +13,14 @@
 # - Mantive a integração com `__git_ps1` quando disponível.
 
 # Como usar
-# - Este arquivo é um backup/versão histórica. Para testar: copie para
-#   `/etc/profile.d/git-prompt.sh` (em permissões adequadas) ou `source` neste caminho.
+# - Sem admin: NAO sobrescreva /etc/profile.d/git-prompt.sh (dentro de
+#   Program Files, exige permissao de admin no Windows).
+# - O proprio script padrao do Git for Windows ja checa
+#   ~/.config/git/git-prompt.sh (pasta do usuario, sem exigir admin) e faz
+#   source dele antes de usar o prompt embutido (ver bloco abaixo, linha ~28).
+#   Copie este arquivo para esse caminho:
+#     cp profiles/Dev/git-prompt.sh ~/.config/git/git-prompt.sh
+#   No Windows isso corresponde a C:\Users\<voce>\.config\git\git-prompt.sh
 
 # Versão refinada do script (comentada):
 
