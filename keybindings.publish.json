@@ -80,6 +80,6 @@
   },
   {
     "key": "ctrl+'",
-    "command": "openInIntegratedTerminal",
+    "command": "workbench.action.terminal.new",
   }
 ]
