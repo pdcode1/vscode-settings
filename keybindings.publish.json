@@ -78,8 +78,12 @@
     "command": "editor.action.transformToLowercase",
     "when": "editorTextFocus && !editorReadonly"
   },
-  {
+   {
     "key": "ctrl+'",
-    "command": "workbench.action.terminal.new",
+    "command": "workbench.action.terminal.toggleTerminal",
+  },
+  {
+    "key": "ctrl+n",
+    "command": "workbench.action.terminal.new"
   }
 ]
