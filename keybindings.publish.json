@@ -85,5 +85,9 @@
   {
     "key": "ctrl+n",
     "command": "workbench.action.terminal.new"
+  },
+  {
+    "key": "ctrl+delete",
+    "command": "workbench.action.terminal.kill",
   }
 ]
